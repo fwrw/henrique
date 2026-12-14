@@ -1,0 +1,38 @@
+export const profile = {
+  name: "João Henrique",
+  firstName: "Henrique",
+  greeting: "Prazer, eu sou Henrique.",
+  roles: "empreendedor · mentor · palestrante",
+  phrase: "da produção à inovação",
+  location: "Igarassu, Pernambuco",
+  locationShort: "Igarassu, PE",
+  email: "joaohenriquessantos43@gmail.com",
+  emailHref: "mailto:joaohenriquessantos43@gmail.com",
+  phone: "+55 81 98947-4514",
+  phoneHref: "tel:+5581989474514",
+  whatsappUrl: "https://wa.me/5581989474514",
+  instagramHandle: "@henriqs.s",
+  instagramUrl: "https://www.instagram.com/henriqs.s/",
+  linkedinLabel: "João Henrique",
+  linkedinUrl: "https://www.linkedin.com/in/joao-henrique-b3b590366/",
+  shortBio:
+    "De Igarassu, PE. Inovação, empreendedorismo e impacto social.",
+  bio: [
+    "Sou João Henrique, jovem negro e periférico de Igarassu, no Litoral Norte de Pernambuco. Comecei a trabalhar cedo — como repositor, auxiliar de eletricidade e mecânico de empilhadeiras — e passei quatro anos na linha de produção de uma indústria automotiva.",
+    "Durante esse tempo, fora do expediente, fui atrás de novos conhecimentos. Tudo mudou quando entrei no mundo da programação e venci um hackathon no Hub Canoa Grande. Ali eu entendi que inovação e empreendedorismo também eram caminhos para alguém com a minha origem.",
+    "Desde então, passei por Startup Way e pelo Early Stage do Sebrae, e a Capyvara, minha empresa, foi aprovada na pré-incubação do Porto Digital e no Centelha 3.",
+    "Hoje atuo como mentor de startups, empreendedor social e palestrante. Levo minha experiência para escolas, eventos e comunidades, porque acredito que o empreendedorismo pode transformar vidas e que a inovação não deve ser privilégio de poucos.",
+  ],
+  mentorship:
+    "Mentoro startups e projetos de inovação na comunidade Maré da Inovação, no Litoral Norte de Pernambuco, e no programa de educação empreendedora do Sebrae-PE. Se você está começando de baixo, essa conversa também é para você.",
+  ecosystem: [
+    "Porto Digital",
+    "Sebrae-PE",
+    "Hub Canoa Grande",
+    "IFPE",
+    "ETE JBL",
+    "Ponto Cidadão",
+    "Prefeitura de Igarassu",
+    "Centelha 3",
+  ],
+} as const;
