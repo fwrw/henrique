@@ -1,0 +1,22 @@
+import { chromium } from '/Users/rafs/.npm/_npx/e41f203b7505f1fb/node_modules/playwright/index.mjs';
+const browser = await chromium.launch();
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+const p = await ctx.newPage();
+const errors = [];
+p.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') errors.push(m.type() + ': ' + m.text()); });
+p.on('pageerror', e => errors.push('pageerror: ' + e.message));
+await p.goto('http://localhost:8080/work', { waitUntil: 'networkidle' });
+await p.waitForTimeout(800);
+await p.hover('a[href="/work/neon-glow"]');
+await p.waitForTimeout(700);
+await p.screenshot({ path: '/Users/rafs/henrique/.dsh-shots/work-hover.png' });
+// light mode
+await p.evaluate(() => { localStorage.setItem('theme', 'light'); });
+await p.reload({ waitUntil: 'networkidle' });
+await p.waitForTimeout(1000);
+await p.screenshot({ path: '/Users/rafs/henrique/.dsh-shots/work-light.png' });
+await p.goto('http://localhost:8080/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(1000);
+await p.screenshot({ path: '/Users/rafs/henrique/.dsh-shots/home-light.png' });
+console.log('CONSOLE ISSUES:', errors.length ? errors.join('\n') : 'none');
+await browser.close();
